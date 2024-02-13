@@ -1,0 +1,12 @@
+﻿  main.cpp
+  mystring.cpp
+C:\Users\dkuku\Downloads\mystring.cpp(106,51): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\dkuku\Downloads\mystring.cpp(116,2): error C2440: return: невозможно преобразовать "mystring" в "mystring"
+C:\Users\dkuku\Downloads\mystring.cpp(116,2): message : Создать class "mystring" с помощью конструктора копий невозможно, так как конструкторы копий неоднозначны или отсутствуют
+C:\Users\dkuku\Downloads\mystring.cpp(121,2): error C2440: return: невозможно преобразовать "mystring" в "mystring"
+C:\Users\dkuku\Downloads\mystring.cpp(121,2): message : Создать class "mystring" с помощью конструктора копий невозможно, так как конструкторы копий неоднозначны или отсутствуют
+C:\Users\dkuku\Downloads\mystring.cpp(141,38): warning C4114: Множественное использование одного и того же квалификатора типа.
+C:\Users\dkuku\Downloads\mystring.cpp(343,20): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\dkuku\Downloads\mystring.cpp(367,39): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\dkuku\Downloads\mystring.cpp(378,2): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Создание кода...

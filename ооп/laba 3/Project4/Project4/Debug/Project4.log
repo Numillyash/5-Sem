@@ -1,0 +1,11 @@
+﻿  Adapter.cpp
+C:\Users\Ася\Desktop\ооп\laba 3\Project4\Project4\Adapter.hpp(1,10): fatal error C1083: Не удается открыть файл включение: curses.h: No such file or directory,
+  controller.cpp
+C:\Users\Ася\Desktop\ооп\laba 3\Project4\Project4\view.hpp(1,10): fatal error C1083: Не удается открыть файл включение: curses.h: No such file or directory,
+  main.cpp
+C:\Users\Ася\Desktop\ооп\laba 3\Project4\Project4\view.hpp(1,10): fatal error C1083: Не удается открыть файл включение: curses.h: No such file or directory,
+  model.cpp
+C:\Users\Ася\Desktop\ооп\laba 3\Project4\Project4\view.hpp(1,10): fatal error C1083: Не удается открыть файл включение: curses.h: No such file or directory,
+  View.cpp
+C:\Users\Ася\Desktop\ооп\laba 3\Project4\Project4\View.hpp(1,10): fatal error C1083: Не удается открыть файл включение: curses.h: No such file or directory,
+  Создание кода...

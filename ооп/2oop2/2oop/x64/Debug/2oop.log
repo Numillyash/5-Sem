@@ -1,0 +1,6 @@
+﻿  checker.cpp
+  play.cpp
+  Source.cpp
+C:\Users\Kirill\source\repos\2oop\2oop\Source.cpp(19,13): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  Generating Code...
+  2oop.vcxproj -> C:\Users\Kirill\source\repos\2oop\x64\Debug\2oop.exe

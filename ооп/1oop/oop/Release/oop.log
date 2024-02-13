@@ -1,0 +1,12 @@
+﻿  main.cpp
+  mystring.cpp
+C:\Users\dkuku\Downloads\mystring.cpp(70,11): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\dkuku\Downloads\mystring.cpp(116,2): error C2440: return: невозможно преобразовать "mystring" в "mystring"
+C:\Users\dkuku\Downloads\mystring.cpp(116,2): message : Создать class "mystring" с помощью конструктора копий невозможно, так как конструкторы копий неоднозначны или отсутствуют
+C:\Users\dkuku\Downloads\mystring.cpp(121,2): error C2440: return: невозможно преобразовать "mystring" в "mystring"
+C:\Users\dkuku\Downloads\mystring.cpp(121,2): message : Создать class "mystring" с помощью конструктора копий невозможно, так как конструкторы копий неоднозначны или отсутствуют
+C:\Users\dkuku\Downloads\mystring.cpp(141,38): warning C4114: Множественное использование одного и того же квалификатора типа.
+C:\Users\dkuku\Downloads\mystring.cpp(251,20): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\dkuku\Downloads\mystring.cpp(325,25): warning C4018: >=: несоответствие типов со знаком и без знака
+C:\Users\dkuku\Downloads\mystring.cpp(327,20): warning C4018: >=: несоответствие типов со знаком и без знака
+C:\Users\dkuku\Downloads\mystring.cpp(378,24): warning C4018: <: несоответствие типов со знаком и без знака
